@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>轻滑清册 SwipeClean — 极简本地 iOS 相册清理工具</title>
+<style>
+  :root {
+    --bg: #F6F4EF;
+    --card: #FFFFFF;
+    --ink: #1B1B1F;
+    --sub: #6E6D6A;
+    --coral: #F1564E;
+    --mint: #2DB886;
+    --border: rgba(0, 0, 0, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0C0C0E;
+      --card: #19191D;
+      --ink: #F6F4EF;
+      --sub: #9B9A97;
+      --coral: #FF6B64;
+      --mint: #46D59F;
+      --border: rgba(255, 255, 255, 0.09);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 56px 24px 80px; }
+  nav { display: flex; justify-content: space-between; align-items: center; margin-bottom: 56px; }
+  .brand { font-weight: 700; font-size: 17px; letter-spacing: -0.02em; text-decoration: none; color: var(--ink); }
+  .links { display: flex; gap: 20px; font-size: 14px; }
+  .links a { color: var(--sub); text-decoration: none; }
+  .links a:hover { color: var(--ink); }
+  .hero { text-align: center; margin-bottom: 52px; }
+  .badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 6px 14px; border-radius: 999px;
+    background: var(--card); border: 1px solid var(--border);
+    font-size: 13px; color: var(--sub); margin-bottom: 20px;
+  }
+  .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--mint); }
+  h1 { font-size: 40px; font-weight: 760; letter-spacing: -0.03em; margin: 0 0 14px; line-height: 1.15; }
+  .lead { font-size: 17px; color: var(--sub); max-width: 520px; margin: 0 auto; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-top: 44px; }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 20px; padding: 22px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+  }
+  .card h3 { margin: 0 0 8px; font-size: 16px; }
+  .card p { margin: 0; font-size: 14px; color: var(--sub); }
+  .pill-row { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-top: 44px; }
+  .btn {
+    display: inline-block; padding: 12px 24px; border-radius: 14px;
+    text-decoration: none; font-size: 15px; font-weight: 600;
+  }
+  .btn-primary { background: var(--ink); color: var(--bg); }
+  .btn-secondary { background: var(--card); color: var(--ink); border: 1px solid var(--border); }
+  footer { margin-top: 64px; text-align: center; font-size: 13px; color: var(--sub); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="./index.html">轻滑清册 · SwipeClean</a>
+      <div class="links">
+        <a href="./privacy.html">隐私政策 / Privacy</a>
+        <a href="./support.html">技术支持 / Support</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="badge"><span class="dot"></span>100% 本地离线 · 零数据收集 · 免费无广告</div>
+      <h1>轻滑一下，清理冗余相册</h1>
+      <p class="lead">专为整理手机里的屏幕截图、转发保存图与大体积视频打造。左滑移入待删，右滑轻松保留，上滑暂不决定。</p>
+      <p class="lead" style="margin-top:10px;font-size:15px;">Swipe left to trash, right to keep, up to skip. A minimalist, 100% on-device iOS photo cleaner for screenshots, saved images, and large videos.</p>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>直击临时废图</h3>
+        <p>自动归集屏幕截图（优先 7 天前旧图）、非相机保存图与按体积排序的大视频，不再面对几万张照片发怵。</p>
+      </div>
+      <div class="card">
+        <h3>复核后再删除</h3>
+        <p>左滑先进入待删篮子，支持随时撤回与网格反悔；确认后一次性调用系统删除，移入「最近删除」保留 30 天。</p>
+      </div>
+      <div class="card">
+        <h3>100% 本地隐私</h3>
+        <p>无账号、无联网上传、无任何追踪 SDK，自动跳过系统 ❤️ 收藏照片，所有处理均在你的 iPhone 本地完成。</p>
+      </div>
+    </section>
+
+    <div class="pill-row">
+      <a class="btn btn-primary" href="./privacy.html">阅读隐私政策 / Privacy Policy</a>
+      <a class="btn btn-secondary" href="./support.html">帮助与联系 / Support</a>
+    </div>
+
+    <footer>
+      © 2026 轻滑清册 SwipeClean · Contact: zlboom@outlook.com
+    </footer>
+  </div>
+</body>
+</html>

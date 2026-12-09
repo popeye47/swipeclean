@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>技术支持 Support — 轻滑清册 SwipeClean</title>
+<style>
+  :root {
+    --bg: #F6F4EF;
+    --card: #FFFFFF;
+    --ink: #1B1B1F;
+    --sub: #6E6D6A;
+    --border: rgba(0, 0, 0, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0C0C0E;
+      --card: #19191D;
+      --ink: #F6F4EF;
+      --sub: #9B9A97;
+      --border: rgba(255, 255, 255, 0.09);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.7;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
+  nav { display: flex; justify-content: space-between; align-items: center; margin-bottom: 36px; }
+  nav a { color: var(--sub); text-decoration: none; font-size: 14px; }
+  nav a.brand { color: var(--ink); font-weight: 700; font-size: 16px; }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 22px; padding: 28px; margin-bottom: 18px;
+  }
+  h1 { margin: 0 0 8px; font-size: 26px; }
+  h2 { font-size: 16px; margin: 0 0 6px; }
+  p { margin: 0; font-size: 14.5px; color: var(--sub); }
+  .faq + .faq { margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--border); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="./index.html">← 轻滑清册 SwipeClean</a>
+      <a href="./privacy.html">隐私政策 / Privacy</a>
+    </nav>
+
+    <div class="card">
+      <h1>帮助与技术支持 · Support</h1>
+      <p>如果你在使用「轻滑清册 SwipeClean」时遇到任何问题或有改进建议，欢迎随时联系我们。</p>
+      <p style="margin-top:12px;color:var(--ink);font-weight:600;">联系邮箱 / Email：<a href="mailto:zlboom@outlook.com" style="color:inherit">zlboom@outlook.com</a></p>
+    </div>
+
+    <div class="card">
+      <div class="faq">
+        <h2>误删了照片可以恢复吗？ / Can I recover deleted photos?</h2>
+        <p>可以。所有通过本应用删除的照片和视频都会进入 iOS 系统相册的「最近删除（Recently Deleted）」保留 30 天，随时可前往系统「照片」App 一键恢复。</p>
+      </div>
+      <div class="faq">
+        <h2>为什么系统 ❤️ 收藏的照片没有出现在清理列表里？</h2>
+        <p>为了保护你的珍贵回忆，应用默认开启了「跳过系统已收藏照片」保护开关。如需调整，可前往首页右上角「设置」中关闭。</p>
+      </div>
+      <div class="faq">
+        <h2>右滑保留过的照片以后还能重新清理吗？</h2>
+        <p>可以。点击首页已审阅完的月份可直接选择「重新审阅」，或在「设置 → 重置全部已保留记录」中一键重置（不会删除任何照片）。</p>
+      </div>
+      <div class="faq">
+        <h2>之前只授权了“部分照片访问”，怎么改为全部？</h2>
+        <p>前往 iPhone「设置 → 轻滑清册 → 照片」选择「完全访问」，或在 App 首页顶部点击「管理选择」补充照片。</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
